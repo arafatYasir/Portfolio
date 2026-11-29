@@ -65,14 +65,7 @@ export const metadata: Metadata = {
     images: ["/images/Yasir_Arafat_Developer_Portfolio_Banner.png"],
   },
   verification: {
-    ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION && {
-      google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
-    }),
-    ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION && {
-      other: {
-        "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION,
-      },
-    }),
+    google: "mWxNqxi5A4s4Uwicxc9Mpa14-cuqKVbf_Wd6aVtPb8Y"
   },
   robots: {
     index: true,
@@ -99,9 +92,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`h-full antialiased`}
     >
-      <head>
-        <meta name="google-site-verification" content="mWxNqxi5A4s4Uwicxc9Mpa14-cuqKVbf_Wd6aVtPb8Y" />
-      </head>
       <body>
         <JsonLd />
         {children}
