@@ -26,7 +26,7 @@ const HeroSection = () => {
 
                 <div id="hero-button" className="mt-[50px]">
                     <Link
-                        href="/resume/YasirArafat_Frontend_Developer_Resume.pdf"
+                        href="/resume/Yasir_Arafat_FullStack_Developer_Resume.pdf"
                         target="_blank"
                         className="cursor-pointer"
                     >
