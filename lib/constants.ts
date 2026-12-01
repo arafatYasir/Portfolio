@@ -101,8 +101,8 @@ export const experiences = [
             intro: "Built responsive web interfaces for international clients, handling development, client communication, and delivery end to end.",
             points: [
                 "Worked on the frontend implementation of an early-stage SaaS MVP using Next.js, TypeScript, Tailwind CSS, and Framer Motion.",
-                "Built a client-side property discovery website in vanilla JavaScript, with property listings, detail views, search and filtering, and interactive map-based browsing powered by Leaflet.js.",
-                "Developed six responsive pages for Water Workforce using HTML5 and CSS3.",
+                "Engineered a property search website handling 20,000 listings in vanilla JavaScript, with listing and detail views, search and filtering, and map-based browsing through Leaflet.js. Used debounced search, limited API requests and map bounding-box queries to load only properties in view, keeping search and map navigation responsive.",
+                "Developed 6 responsive pages with 24+ content sections for Water Workforce (waterworkforce.com) using HTML5 and CSS3, now live in production on desktop and mobile.",
                 "Converted Figma designs into responsive, pixel-accurate web pages.",
                 "Communicated directly with clients, adapted to changing requirements, and delivered revisions based on feedback."
             ]
