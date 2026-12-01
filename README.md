@@ -2,7 +2,7 @@
 
 # Yasir Arafat — Portfolio
 
-MERN stack developer and competitive programmer from Dhaka, Bangladesh.
+Full-Stack developer and competitive programmer from Dhaka, Bangladesh.
 
 [Live Site](https://yasir-arafat.vercel.app)
 
@@ -18,7 +18,7 @@ MERN stack developer and competitive programmer from Dhaka, Bangladesh.
 
 ## 👋 About
 
-Personal single-page developer portfolio of Yasir Arafat, a MERN stack developer and competitive programmer based in Dhaka, Bangladesh.
+Personal single-page developer portfolio of Yasir Arafat, a Full-Stack developer and competitive programmer based in Dhaka, Bangladesh.
 
 ## ✨ Features
 

@@ -9,13 +9,13 @@ const jsonLd = {
             name: "Yasir Arafat",
             url: SITE_URL,
             image: `${SITE_URL}/images/Yasir_Arafat.jpg`,
-            jobTitle: "MERN Stack Developer",
-            description: "Yasir Arafat is a MERN stack developer and competitive programmer from Dhaka, Bangladesh.",
+            jobTitle: "Full-Stack Developer",
+            description: "Yasir Arafat is a Full-Stack developer and competitive programmer from Dhaka, Bangladesh.",
             disambiguatingDescription:
-                "MERN stack developer and competitive programmer based in Dhaka, Bangladesh.",
+                "Full-Stack developer and competitive programmer based in Dhaka, Bangladesh.",
             hasOccupation: {
                 "@type": "Occupation",
-                name: "MERN Stack Developer",
+                name: "Full-Stack Developer",
                 occupationLocation: {
                     "@type": "City",
                     name: "Dhaka",
@@ -29,6 +29,7 @@ const jsonLd = {
             },
             nationality: { "@type": "Country", name: "Bangladesh" },
             knowsAbout: [
+                "Full-Stack",
                 "MERN Stack",
                 "MongoDB",
                 "Express.js",
@@ -60,7 +61,7 @@ const jsonLd = {
             "@type": "ProfilePage",
             "@id": `${SITE_URL}/#profilepage`,
             url: SITE_URL,
-            name: "Yasir Arafat | MERN Stack Developer & Competitive Programmer",
+            name: "Yasir Arafat | Full-Stack Developer & Competitive Programmer",
             isPartOf: { "@id": `${SITE_URL}/#website` },
             mainEntity: { "@id": `${SITE_URL}/#person` },
         },

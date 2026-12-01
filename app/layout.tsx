@@ -12,12 +12,12 @@ const monstserrat = Montserrat({
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL!;
 const DESCRIPTION =
-  "Yasir Arafat is a MERN stack developer and competitive programmer from Dhaka, Bangladesh. Explore his projects, skills, and contact info.";
+  "Yasir Arafat is a Full-Stack developer and competitive programmer from Dhaka, Bangladesh. Explore his projects, skills, and contact info.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Yasir Arafat | MERN Stack Developer & Competitive Programmer",
+    default: "Yasir Arafat | Full-Stack Developer & Competitive Programmer",
     template: "%s | Yasir Arafat",
   },
   description: DESCRIPTION,
@@ -25,12 +25,12 @@ export const metadata: Metadata = {
   keywords: [
     "Yasir Arafat",
     "Yasir Arafat developer",
-    "Yasir Arafat MERN stack developer",
+    "Yasir Arafat Full-Stack developer",
     "Yasir Arafat full stack developer",
     "Yasir Arafat competitive programmer",
     "Yasir Arafat Bangladesh",
     "Yasir Arafat portfolio",
-    "MERN stack developer Dhaka",
+    "Full-Stack developer Dhaka",
     "full stack developer Bangladesh",
   ],
   authors: [{ name: "Yasir Arafat", url: SITE_URL }],
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     siteName: "Yasir Arafat",
-    title: "Yasir Arafat | MERN Stack Developer & Competitive Programmer",
+    title: "Yasir Arafat | Full-Stack Developer & Competitive Programmer",
     description: DESCRIPTION,
     locale: "en_US",
     images: [
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/png",
-        alt: "Yasir Arafat - MERN Stack Developer",
+        alt: "Yasir Arafat | Full-Stack Developer & Competitive Programmer",
       },
     ],
   },
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@arafatYasir09",
     creator: "@arafatYasir09",
-    title: "Yasir Arafat | MERN Stack Developer & Competitive Programmer",
+    title: "Yasir Arafat | Full-Stack Developer & Competitive Programmer",
     description: DESCRIPTION,
     images: ["/images/Yasir_Arafat_Developer_Portfolio_Banner.png"],
   },
