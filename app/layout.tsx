@@ -48,10 +48,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/images/Yasir_Arafat_Developer_Portfolio_Banner.png",
+        url: "/images/Yasir_Arafat_Portfolio_Banner.webp",
         width: 1200,
         height: 630,
-        type: "image/png",
+        type: "image/webp",
         alt: "Yasir Arafat | Full-Stack Developer & Competitive Programmer",
       },
     ],
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     creator: "@arafatYasir09",
     title: "Yasir Arafat | Full-Stack Developer & Competitive Programmer",
     description: DESCRIPTION,
-    images: ["/images/Yasir_Arafat_Developer_Portfolio_Banner.png"],
+    images: ["/images/Yasir_Arafat_Portfolio_Banner.webp"],
   },
   verification: {
     google: "mWxNqxi5A4s4Uwicxc9Mpa14-cuqKVbf_Wd6aVtPb8Y"
