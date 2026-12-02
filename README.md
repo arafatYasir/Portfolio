@@ -14,7 +14,7 @@ Full-Stack developer and competitive programmer from Dhaka, Bangladesh.
 
 </div>
 
-<img width="1919" height="1078" alt="Screenshot 2026-11-28 163928" src="https://github.com/user-attachments/assets/4ee55c2d-3312-44e9-a347-b8479ecd5701" />
+<img width="1919" height="1045" alt="Screenshot 2026-12-01 235023" src="https://github.com/user-attachments/assets/bd00351f-d51b-46d9-8963-20dfe22775a5" />
 
 ## 👋 About
 
